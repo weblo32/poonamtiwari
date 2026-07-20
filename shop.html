@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop The Collection | Poonam Tiwari Luxury Handlooms</title>
+    <meta name="description" content="Shop designer linen dresses, cotton coords sets, and organic silk silhouettes. Fully tailored resort wear designed by Poonam Tiwari.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/logo-final.png">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         1. Premium Curtain Preloader
+         ========================================== -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-panel preloader-panel-left"></div>
+        <div class="preloader-panel preloader-panel-right"></div>
+        <div class="loader-content">
+            <div class="loader-logo-wrapper">
+                <img src="assets/logo-final.png" alt="Poonam Tiwari" class="loader-logo-img">
+                <div class="loader-logo-shine"></div>
+            </div>
+            <div class="loader-progress-track">
+                <div class="loader-progress-bar"></div>
+            </div>
+            <div class="loader-brand-name">POONAM TIWARI</div>
+            <div class="loader-brand-subtitle">ATELIER</div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         2. Announcement Bar
+         ========================================== -->
+    <div class="announcement-bar">
+        Complimentary Shipping on all Domestic Luxury Orders | Sourced Consciously
+    </div>
+
+    <!-- ==========================================
+         3. Sticky Header
+         ========================================== -->
+    <header id="header" class="header">
+        <div class="header-container">
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link active">Shop</a>
+                <a href="about.html" class="nav-link">Our Story</a>
+            </nav>
+            <div id="mobile-nav-trigger" class="mobile-nav-trigger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <!-- Center: Brand Logo Image -->
+            <a href="index.html" class="logo">
+                <img src="assets/logo-final.png" alt="Poonam Tiwari Logo" class="logo-image">
+            </a>
+
+            <div class="header-actions">
+                <a href="#" class="action-btn" aria-label="Search">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         4. Mobile Off-Canvas Menu Drawer
+         ========================================== -->
+    <div id="mobile-nav-menu" class="mobile-nav-menu">
+        <div id="mobile-nav-close" class="mobile-nav-close">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            Close Menu
+        </div>
+        <ul class="mobile-menu-links">
+            <li><a href="index.html" class="mobile-menu-link">Home</a></li>
+            <li><a href="shop.html" class="mobile-menu-link">Shop Collection</a></li>
+            <li><a href="about.html" class="mobile-menu-link">Our Story</a></li>
+        </ul>
+    </div>
+
+    <!-- ==========================================
+         5. Shop Banner
+         ========================================== -->
+    <section class="shop-banner">
+        <div class="container">
+            <h1 class="section-title">The Atelier Collection</h1>
+            <p style="color: var(--color-text-muted); max-width: 600px; margin: 10px auto 0 auto; font-size: 14px;">
+Consciously crafted from pure cotton, pure mul, and beautifully highlighted organza, this Amritsari suit is designed for effortless luxury.
+        </div>
+    </section>
+
+    <!-- ==========================================
+         6. Shop Container
+         ========================================== -->
+    <main class="shop-container">
+        <!-- Sidebar filters -->
+        <aside class="filter-sidebar">
+            <!-- Filter: Category -->
+            <div class="filter-group">
+                <h3 class="filter-title">Category</h3>
+                <ul class="filter-list">
+                    <li class="filter-item">
+                        <label>
+                            <input type="checkbox" data-group="category" data-value="Dresses"> Dresses
+                        </label>
+                    </li>
+                    <li class="filter-item">
+                        <label>
+                            <input type="checkbox" data-group="category" data-value="Coord-Sets"> Coord Sets
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Filter: Fabric -->
+            <div class="filter-group">
+                <h3 class="filter-title">Fabric</h3>
+                <ul class="filter-list">
+                    <li class="filter-item">
+                        <label>
+                            <input type="checkbox" data-group="fabric" data-value="Linen"> Organic Linen
+                        </label>
+                    </li>
+                    <li class="filter-item">
+                        <label>
+                            <input type="checkbox" data-group="fabric" data-value="Cotton"> Handspun Cotton
+                        </label>
+                    </li>
+                    <li class="filter-item">
+                        <label>
+                            <input type="checkbox" data-group="fabric" data-value="Silk"> Pure Silk
+                        </label>
+                    </li>
+                    <li class="filter-item">
+                        <label>
+                            <input type="checkbox" data-group="fabric" data-value="Mal-mal"> Soft Mulmul
+                        </label>
+                    </li>
+                    <li class="filter-item">
+                        <label>
+                            <input type="checkbox" data-group="fabric" data-value="Organza"> Sheer Organza
+                        </label>
+                    </li>
+                </ul>
+            </div>
+            
+            <div style="padding: 20px; background-color: var(--color-bg-secondary); border: 1px solid var(--color-border); text-align: center;">
+                <p style="font-family: var(--font-heading); font-size: 18px; margin-bottom: 5px;">Artisanal Guarantee</p>
+                <p style="font-size: 11px; color: var(--color-text-muted); line-height: 1.5;">Every dress is handmade by single-weaving artisan looms, dyed using non-toxic certified colors.</p>
+            </div>
+        </aside>
+
+        <!-- Main product view -->
+        <section>
+            <!-- Toolbar sorting -->
+            <div class="shop-toolbar">
+                <div>
+                    <span>Showing all 4 designs</span>
+                </div>
+                <div class="toolbar-sorting">
+                    <label for="shop-sort">Sort By:</label>
+                    <select id="shop-sort">
+                        <option value="featured">Featured</option>
+                        <option value="alphabetical">Alphabetically, A-Z</option>
+                        <option value="price-low-high">Price, Low to High</option>
+                        <option value="price-high-low">Price, High to Low</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-id="1" data-price="12000.00" data-fabric="Linen" data-category="Dresses">
+                    <div class="product-media">
+                        <img src="assets/prod1.png" alt="Aria Linen Wrap Dress" class="product-img">
+                        <span class="product-badge">Best Seller</span>
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Aria Linen Wrap Dress</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 12,000.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #F0EDE8;"></span>
+                            <span class="swatch" style="background-color: #6C5B4C;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-id="2" data-price="14500.00" data-fabric="Cotton" data-category="Coord-Sets">
+                    <div class="product-media">
+                        <img src="assets/prod2.png" alt="Sienna Cotton Co-ord Set" class="product-img">
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Sienna Cotton Co-ord Set</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 14,500.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #C67C65;"></span>
+                            <span class="swatch" style="background-color: #E2E1DD;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-id="3" data-price="18000.00" data-fabric="Silk" data-category="Dresses">
+                    <div class="product-media">
+                        <img src="assets/prod3.png" alt="Zuri Mustard Silk Midi" class="product-img">
+                        <span class="product-badge">Exclusive</span>
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Zuri Mustard Silk Midi</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 18,000.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #E0BA55;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-id="4" data-price="15200.00" data-fabric="Linen" data-category="Dresses">
+                    <div class="product-media">
+                        <img src="assets/prod4.png" alt="Sage Green Utility Dress" class="product-img">
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Sage Green Utility Dress</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 15,200.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #8CA086;"></span>
+                            <span class="swatch" style="background-color: #ECE7DF;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mulmul 1 -->
+                <div class="product-card" data-id="5" data-price="12000.00" data-fabric="Mal-mal" data-category="Dresses">
+                    <div class="product-media">
+                        <img src="assets/mulmul1.png" alt="Mulmul Ivory Kalidar Kurta" class="product-img">
+                        <span class="product-badge">New</span>
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Mulmul Ivory Kalidar Kurta</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 12,000.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #FAF9F6;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mulmul 2 -->
+                <div class="product-card" data-id="6" data-price="13500.00" data-fabric="Mal-mal" data-category="Dresses">
+                    <div class="product-media">
+                        <img src="assets/mulmul2.png" alt="Mulmul Sage Anarkali" class="product-img">
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Mulmul Sage Anarkali</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 13,500.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #A9BA9D;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mulmul 3 -->
+                <div class="product-card" data-id="7" data-price="12800.00" data-fabric="Mal-mal" data-category="Coord-Sets">
+                    <div class="product-media">
+                        <img src="assets/mulmul3.png" alt="Mulmul Indigo Block-Print Set" class="product-img">
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Mulmul Indigo Block-Print Set</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 12,800.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #2F4F4F;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mulmul 4 -->
+                <div class="product-card" data-id="8" data-price="14000.00" data-fabric="Mal-mal" data-category="Coord-Sets">
+                    <div class="product-media">
+                        <img src="assets/mulmul4.png" alt="Mulmul Rose Pink Coord Set" class="product-img">
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Mulmul Rose Pink Coord Set</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 14,000.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #E8C3C9;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mulmul 5 -->
+                <div class="product-card" data-id="9" data-price="12500.00" data-fabric="Mal-mal" data-category="Dresses">
+                    <div class="product-media">
+                        <img src="assets/mulmul5.png" alt="Mulmul Lilac Lounge Kaftan" class="product-img">
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Mulmul Lilac Lounge Kaftan</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 12,500.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #D6CADD;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cotton 1 -->
+                <div class="product-card" data-id="10" data-price="13200.00" data-fabric="Cotton" data-category="Dresses">
+                    <div class="product-media">
+                        <img src="assets/cotton1.png" alt="Cotton Sienna Tiered Dress" class="product-img">
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Cotton Sienna Tiered Dress</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 13,200.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #C67C65;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cotton 2 -->
+                <div class="product-card" data-id="11" data-price="14500.00" data-fabric="Cotton" data-category="Coord-Sets">
+                    <div class="product-media">
+                        <img src="assets/cotton2.png" alt="Cotton Terracotta Tailored Set" class="product-img">
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Cotton Terracotta Tailored Set</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 14,500.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #A0522D;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cotton 3 -->
+                <div class="product-card" data-id="12" data-price="15200.00" data-fabric="Cotton" data-category="Dresses">
+                    <div class="product-media">
+                        <img src="assets/prod4.png" alt="Cotton Sage Utility Shirtdress" class="product-img">
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Cotton Sage Utility Shirtdress</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 15,200.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #8CA086;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cotton 4 -->
+                <div class="product-card" data-id="13" data-price="12600.00" data-fabric="Cotton" data-category="Dresses">
+                    <div class="product-media">
+                        <img src="assets/hero4.png" alt="Cotton Indigo Loom Dress" class="product-img">
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Cotton Indigo Loom Dress</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 12,600.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #1F305E;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cotton 5 -->
+                <div class="product-card" data-id="14" data-price="13900.00" data-fabric="Cotton" data-category="Coord-Sets">
+                    <div class="product-media">
+                        <img src="assets/hero5.png" alt="Cotton Gold Embroidered Coord" class="product-img">
+                        <span class="product-badge">Exclusive</span>
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Cotton Gold Embroidered Coord</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 13,900.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #FAF9F6;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Organza 1 -->
+                <div class="product-card" data-id="15" data-price="18500.00" data-fabric="Organza" data-category="Dresses">
+                    <div class="product-media">
+                        <img src="assets/hero2.png" alt="Organza Midas Gold Saree" class="product-img">
+                        <span class="product-badge">Premium</span>
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Organza Midas Gold Saree</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 18,500.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #C5A880;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Organza 2 -->
+                <div class="product-card" data-id="16" data-price="16800.00" data-fabric="Organza" data-category="Dresses">
+                    <div class="product-media">
+                        <img src="assets/hero1.png" alt="Organza Pastel Lilac Midi" class="product-img">
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Organza Pastel Lilac Midi</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 16,800.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #E6E6FA;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Organza 3 -->
+                <div class="product-card" data-id="17" data-price="17200.00" data-fabric="Organza" data-category="Dresses">
+                    <div class="product-media">
+                        <img src="assets/hero6.png" alt="Organza Sage Floral Kurta Set" class="product-img">
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Organza Sage Floral Kurta Set</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 17,200.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #8CA086;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Organza 4 -->
+                <div class="product-card" data-id="18" data-price="17900.00" data-fabric="Organza" data-category="Dresses">
+                    <div class="product-media">
+                        <img src="assets/hero3.png" alt="Organza Gold Textile Wrap" class="product-img">
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Organza Gold Textile Wrap</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 17,900.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #FAF0E6;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Organza 5 -->
+                <div class="product-card" data-id="19" data-price="19000.00" data-fabric="Organza" data-category="Dresses">
+                    <div class="product-media">
+                        <img src="assets/prod3.png" alt="Organza Zuri Silk Midi" class="product-img">
+                        <span class="product-badge">Exclusive</span>
+                        <div class="product-quick-add">Quick Inquiry</div>
+                    </div>
+                    <div class="product-details">
+                        <span class="product-brand">Poonam Tiwari</span>
+                        <h3 class="product-title">Organza Zuri Silk Midi</h3>
+                        <div class="product-price-container">
+                            <span class="product-price">Rs. 19,000.00</span>
+                        </div>
+                        <div class="product-swatches">
+                            <span class="swatch active" style="background-color: #E0BA55;"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         6. Footer
+         ========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo-block">
+                    <div>
+                        <div class="logo-main" style="font-family: var(--font-cursive); font-size: 40px; color: var(--color-bg-primary);">pt</div>
+                        <div class="logo-sub" style="font-size: 10px; font-weight: 500; letter-spacing: 4px; color: var(--color-bg-primary); margin-top: -5px;">POONAM TIWARI</div>
+                    </div>
+                    <p class="footer-desc">Premium garments designed consciously, blending Indian handloom legacy with modern minimalist resort silhouettes.</p>
+                </div>
+                <div>
+                    <h3 class="footer-title">Collections</h3>
+                    <ul class="footer-links">
+                        <li><a href="shop.html" class="footer-link">All Silhouettes</a></li>
+                        <li><a href="shop.html" class="footer-link">Linen Resort</a></li>
+                        <li><a href="shop.html" class="footer-link">Mulberry Silks</a></li>
+                        <li><a href="shop.html" class="footer-link">Coord Sets</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title">Brand Care</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html" class="footer-link">Our Heritage</a></li>
+                        <li><a href="about.html" class="footer-link">Artisanal Weaves</a></li>
+                        <li><a href="#" class="footer-link">Fabric Wash Care</a></li>
+                        <li><a href="#" class="footer-link">Sustainability Pledge</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-title">Contact Us</h3>
+                    <div class="footer-contact">
+                        <p>Address: DLF Farms, Chhatarpur, New Delhi, India</p>
+                        <p>Email: contact@poonamtiwari.com</p>
+                        <p>Phone: +91 80907 40233</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Poonam Tiwari. All rights reserved. Designed consciously.</p>
+                <div class="footer-bottom-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         Search Overlay
+         ========================================== -->
+    <div id="search-overlay" class="search-overlay">
+        <div class="search-overlay-close" id="search-close-btn">&times;</div>
+        <div class="search-container">
+            <h2 class="search-title">Search Poonam Tiwari</h2>
+            <div class="search-input-wrapper">
+                <input type="text" id="search-input" class="search-input" placeholder="Type to search for linen, cotton, organza, dresses..." autofocus>
+                <div class="search-input-line"></div>
+            </div>
+            <div id="search-results-grid" class="product-grid search-results-grid">
+                <!-- Dynamic search results will appear here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         Product Details Dialog Modal (NEW POPUP SYSTEM)
+         ========================================== -->
+    <div id="product-modal-overlay" class="modal-overlay">
+        <div class="modal-container">
+            <div id="modal-close-btn" class="modal-close-btn">&times;</div>
+            <div class="modal-left">
+                <img id="modal-img" src="" alt="Product Detail Image">
+            </div>
+            <div class="modal-right">
+                <div>
+                    <span class="detail-brand">Poonam Tiwari Atelier</span>
+                    <h2 id="modal-title" class="detail-title">Product Title</h2>
+                </div>
+                <div id="modal-price" class="detail-price">Rs. 12,000.00</div>
+                <p id="modal-desc" class="detail-desc">Product description goes here.</p>
+                
+                <!-- Size Selector -->
+                <div class="option-selector">
+                    <span class="option-label">Select Size</span>
+                    <div class="size-options">
+                        <button class="size-btn" data-size="XS">XS</button>
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                    </div>
+                </div>
+
+                <!-- Inquiry CTA -->
+                <button id="whatsapp-inquiry-btn" class="btn-whatsapp-inquiry">
+                    <svg width="16" height="16" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.5-5.739-1.446L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.49 1.977 14.02 1.053 11.396 1.05c-5.439 0-9.867 4.375-9.87 9.803-.001 1.73.457 3.419 1.323 4.89l-.994 3.634 3.738-.973zm11.597-6.999c-.3-.15-1.771-.875-2.046-.975-.276-.1-.476-.15-.676.15-.2.3-.775.975-.95 1.175-.175.2-.35.225-.65.075-1.206-.6-2.054-1.05-2.862-2.45-.175-.3-.175-.5-.3-.65.1-.15.2-.3.3-.45.1-.15.15-.25.225-.4.075-.15.038-.3-.018-.45-.056-.15-.476-1.15-.65-1.575-.175-.425-.375-.375-.525-.375h-.45c-.175 0-.45.075-.675.325-.225.25-.875.85-.875 2.075s.9 2.4 1.025 2.575c.125.175 1.766 2.7 4.28 3.78 2.515 1.08 2.515.72 2.965.675.45-.045 1.771-.72 2.021-1.425.25-.7.25-1.3 1.175-1.425z"/></svg>
+                    Inquire on WhatsApp
+                </button>
+
+                <!-- Product Specifications Accordion -->
+                <div class="detail-accordion">
+                    <div class="accordion-item active">
+                        <div class="accordion-header">Fabric Details</div>
+                        <div class="accordion-content">
+                            <table style="width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 5px;">
+                                <tr style="border-bottom: 1px solid var(--color-border);">
+                                    <td style="padding: 8px 0; font-weight: 500; width: 110px;">Composition</td>
+                                    <td id="modal-fabric" style="padding: 8px 0;">100% Handloom Flax Linen</td>
+                                </tr>
+                                <tr style="border-bottom: 1px solid var(--color-border);">
+                                    <td style="padding: 8px 0; font-weight: 500;">Design Code</td>
+                                    <td id="modal-code" style="padding: 8px 0;">PT-DRESS-ARIA-01</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-header">Wash Care</div>
+                        <div class="accordion-content">
+                            <p style="margin-top: 5px;">Dry clean recommended for the first wash to preserve organic fibers. Mild hand wash subsequently. Warm iron inside out.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         Floating WhatsApp Chat Widget
+         ========================================== -->
+    <div class="wa-widget">
+        <div id="wa-chat-box" class="wa-chat-box">
+            <div class="wa-chat-header">
+                <div class="wa-avatar">pt</div>
+                <div class="wa-brand-info">
+                    <div class="wa-brand-name">Poonam Tiwari</div>
+                    <div class="wa-brand-status">Online</div>
+                </div>
+            </div>
+            <div class="wa-chat-body">
+                <div class="wa-bubble">
+                    Hello! Welcome to Poonam Tiwari. How can we assist you with our luxury handloom fabric collections today?
+                    <span class="wa-bubble-time">Just now</span>
+                </div>
+            </div>
+            <div class="wa-chat-footer">
+                <input type="text" id="wa-input" class="wa-input" placeholder="Type a message...">
+                <button id="wa-send-btn" class="wa-send-btn" aria-label="Send WhatsApp message">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="wa-trigger" class="wa-trigger" aria-label="Open WhatsApp Chat">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.5-5.739-1.446L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.965C16.49 1.977 14.02 1.053 11.396 1.05c-5.439 0-9.867 4.375-9.87 9.803-.001 1.73.457 3.419 1.323 4.89l-.994 3.634 3.738-.973zm11.597-6.999c-.3-.15-1.771-.875-2.046-.975-.276-.1-.476-.15-.676.15-.2.3-.775.975-.95 1.175-.175.2-.35.225-.65.075-1.206-.6-2.054-1.05-2.862-2.45-.175-.3-.175-.5-.3-.65.1-.15.2-.3.3-.45.1-.15.15-.25.225-.4.075-.15.038-.3-.018-.45-.056-.15-.476-1.15-.65-1.575-.175-.425-.375-.375-.525-.375h-.45c-.175 0-.45.075-.675.325-.225.25-.875.85-.875 2.075s.9 2.4 1.025 2.575c.125.175 1.766 2.7 4.28 3.78 2.515 1.08 2.515.72 2.965.675.45-.045 1.771-.72 2.021-1.425.25-.7.25-1.3 1.175-1.425z"/></svg>
+        </div>
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
